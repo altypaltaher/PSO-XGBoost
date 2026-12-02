@@ -1,0 +1,22 @@
+temporal splits 1 {0: '2017-08-05', 1: '2017-08-23', 'dropped_test_apps_with_earlier_capture': 8}
+andmal_temporal_f0: train=24221 cal=8059 te=9460 inner=0.6207 (14.8 min)
+DONE temporal
+category splits 4 ['Adware', 'Ransomware', 'SMSmalware', 'Scareware']
+andmal_category_f0: train=23485 cal=7835 te=10580 inner=0.6350 (20.6 min)
+andmal_category_f1: train=23530 cal=7850 te=10520 inner=0.6133 (12.0 min)
+andmal_category_f2: train=23663 cal=7869 te=10368 inner=0.6349 (4.6 min)
+andmal_category_f3: train=23602 cal=7866 te=10432 inner=0.6312 (1.5 min)
+DONE category
+family splits 5 
+andmal_family_f0: train=25151 cal=8384 te=8365 inner=0.6196 (4.2 min)
+andmal_family_f1: train=25150 cal=8384 te=8366 inner=0.6308 (4.1 min)
+andmal_family_f2: train=25120 cal=8373 te=8407 inner=0.6282 (1.6 min)
+andmal_family_f3: train=25153 cal=8385 te=8362 inner=0.6299 (1.8 min)
+andmal_family_f4: train=25124 cal=8376 te=8400 inner=0.6184 (2.0 min)
+DONE family
+clean f0: background remotes 419, pool flows dropped 0.760, apps left 2107 (benign 1700, malicious 407), flows 41215
+clean f1: background remotes 417, pool flows dropped 0.766, apps left 2107 (benign 1700, malicious 407), flows 41149
+clean f2: background remotes 419, pool flows dropped 0.769, apps left 2106 (benign 1700, malicious 406), flows 41216
+clean f3: background remotes 418, pool flows dropped 0.763, apps left 2107 (benign 1700, malicious 407), flows 41151
+clean f4: background remotes 427, pool flows dropped 0.769, apps left 2107 (benign 1700, malicious 407), flows 41094
+DONE clean

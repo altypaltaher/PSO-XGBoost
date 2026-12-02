@@ -1,0 +1,11 @@
+clean f0: background remotes 419, pool flows dropped 0.760, apps left 2107 (benign 1700, malicious 407), flows 41215
+andmal_clean_f0: train=24663 cal=8221 te=8271 inner=nan (2.3 min)
+clean f1: background remotes 417, pool flows dropped 0.766, apps left 2107 (benign 1700, malicious 407), flows 41149
+andmal_clean_f1: train=24593 cal=8199 te=8257 inner=nan (1.4 min)
+clean f2: background remotes 419, pool flows dropped 0.769, apps left 2106 (benign 1700, malicious 406), flows 41216
+andmal_clean_f2: train=24598 cal=8199 te=8279 inner=nan (2.6 min)
+clean f3: background remotes 418, pool flows dropped 0.763, apps left 2107 (benign 1700, malicious 407), flows 41151
+andmal_clean_f3: train=24639 cal=8213 te=8239 inner=nan (0.7 min)
+clean f4: background remotes 427, pool flows dropped 0.769, apps left 2107 (benign 1700, malicious 407), flows 41094
+andmal_clean_f4: train=24664 cal=8220 te=8150 inner=nan (0.6 min)
+DONE clean

@@ -1,3 +1,4 @@
 data/*_tmp.parquet
 results/fold_predictions/keep20_*
 __pycache__/
+sessions/

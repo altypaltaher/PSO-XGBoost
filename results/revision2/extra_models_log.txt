@@ -1,0 +1,41 @@
+andmal 0 CatBoost 3s
+andmal 0 Balanced RF 4s
+andmal 0 EasyEnsemble 6s
+andmal 0 MLP 1s
+andmal 1 CatBoost 4s
+andmal 1 Balanced RF 4s
+andmal 1 EasyEnsemble 5s
+andmal 1 MLP 2s
+andmal 2 CatBoost 4s
+andmal 2 Balanced RF 4s
+andmal 2 EasyEnsemble 5s
+andmal 2 MLP 2s
+andmal 3 CatBoost 4s
+andmal 3 Balanced RF 4s
+andmal 3 EasyEnsemble 5s
+andmal 3 MLP 1s
+andmal 4 CatBoost 4s
+andmal 4 Balanced RF 4s
+andmal 4 EasyEnsemble 5s
+andmal 4 MLP 3s
+aagm 0 CatBoost 3s
+aagm 0 Balanced RF 3s
+aagm 0 EasyEnsemble 8s
+aagm 0 MLP 2s
+aagm 1 CatBoost 3s
+aagm 1 Balanced RF 3s
+aagm 1 EasyEnsemble 6s
+aagm 1 MLP 28s
+aagm 2 CatBoost 8s
+aagm 2 Balanced RF 6s
+aagm 2 EasyEnsemble 11s
+aagm 2 MLP 35s
+aagm 3 CatBoost 6s
+aagm 3 Balanced RF 6s
+aagm 3 EasyEnsemble 11s
+aagm 3 MLP 6s
+aagm 4 CatBoost 7s
+aagm 4 Balanced RF 7s
+aagm 4 EasyEnsemble 11s
+aagm 4 MLP 33s
+DONE

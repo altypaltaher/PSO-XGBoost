@@ -1,0 +1,36 @@
+andmal appid main 0 small (41900, 70) malware 0.189
+  f0 PSO-XGBoost: inner AUC 0.6213 {'learning_rate': 0.026307944587863025, 'max_depth': 6, 'n_estimators': 234, 'subsample': 0.6290325359548296, 'colsample_bytree': 0.6829931112596053} (3.3 min)
+andmal_appid_main_r0_f0_small.npz saved: train=20112 cal=8380 calseen=5028 te=8380 (3.7 min)
+  f1 PSO-XGBoost: inner AUC 0.6197 {'learning_rate': 0.01, 'max_depth': 10, 'n_estimators': 189, 'subsample': 0.6065165502315275, 'colsample_bytree': 1.0} (4.2 min)
+andmal_appid_main_r0_f1_small.npz saved: train=20111 cal=8381 calseen=5028 te=8380 (4.6 min)
+  f2 PSO-XGBoost: inner AUC 0.6172 {'learning_rate': 0.018916040600945268, 'max_depth': 7, 'n_estimators': 161, 'subsample': 0.7048424619419482, 'colsample_bytree': 0.7447838853477227} (1.4 min)
+andmal_appid_main_r0_f2_small.npz saved: train=20112 cal=8380 calseen=5028 te=8380 (1.9 min)
+  f3 PSO-XGBoost: inner AUC 0.6259 {'learning_rate': 0.13777155982364184, 'max_depth': 4, 'n_estimators': 222, 'subsample': 0.8730952165115383, 'colsample_bytree': 0.7574787875779504} (1.2 min)
+andmal_appid_main_r0_f3_small.npz saved: train=20111 cal=8380 calseen=5028 te=8381 (1.7 min)
+  f4 PSO-XGBoost: inner AUC 0.6154 {'learning_rate': 0.07261355844886482, 'max_depth': 5, 'n_estimators': 307, 'subsample': 0.6505898581139644, 'colsample_bytree': 0.7935545205061836} (1.6 min)
+andmal_appid_main_r0_f4_small.npz saved: train=20112 cal=8380 calseen=5029 te=8379 (2.0 min)
+DONE andmal appid main 0 small
+andmal appid main 1 small (41900, 70) malware 0.189
+  f0 PSO-XGBoost: inner AUC 0.6189 {'learning_rate': 0.01, 'max_depth': 10, 'n_estimators': 157, 'subsample': 0.7187924061611687, 'colsample_bytree': 0.9290208780222448} (5.9 min)
+andmal_appid_main_r1_f0_small.npz saved: train=20112 cal=8380 calseen=5028 te=8380 (6.3 min)
+  f1 PSO-XGBoost: inner AUC 0.6062 {'learning_rate': 0.01, 'max_depth': 11, 'n_estimators': 137, 'subsample': 0.7015006415851852, 'colsample_bytree': 0.7538227950410271} (6.7 min)
+andmal_appid_main_r1_f1_small.npz saved: train=20112 cal=8380 calseen=5028 te=8380 (7.2 min)
+  f2 PSO-XGBoost: inner AUC 0.6253 {'learning_rate': 0.014061122590205932, 'max_depth': 9, 'n_estimators': 227, 'subsample': 0.8583642425606313, 'colsample_bytree': 0.8280273947720768} (5.1 min)
+andmal_appid_main_r1_f2_small.npz saved: train=20112 cal=8380 calseen=5028 te=8380 (5.5 min)
+  f3 PSO-XGBoost: inner AUC 0.6141 {'learning_rate': 0.03326732779368623, 'max_depth': 6, 'n_estimators': 400, 'subsample': 0.5327504131646394, 'colsample_bytree': 1.0} (3.6 min)
+andmal_appid_main_r1_f3_small.npz saved: train=20112 cal=8379 calseen=5028 te=8381 (4.1 min)
+  f4 PSO-XGBoost: inner AUC 0.6277 {'learning_rate': 0.01, 'max_depth': 10, 'n_estimators': 210, 'subsample': 0.5177867951566487, 'colsample_bytree': 0.8248764017131947} (5.7 min)
+andmal_appid_main_r1_f4_small.npz saved: train=20112 cal=8380 calseen=5029 te=8379 (6.1 min)
+DONE andmal appid main 1 small
+andmal appid main 2 small (41900, 70) malware 0.189
+  f0 PSO-XGBoost: inner AUC 0.6167 {'learning_rate': 0.021140744759871606, 'max_depth': 9, 'n_estimators': 108, 'subsample': 0.8817151432500384, 'colsample_bytree': 0.7069720903579011} (3.9 min)
+andmal_appid_main_r2_f0_small.npz saved: train=20112 cal=8380 calseen=5028 te=8380 (4.4 min)
+  f1 PSO-XGBoost: inner AUC 0.6116 {'learning_rate': 0.03284769575339985, 'max_depth': 5, 'n_estimators': 353, 'subsample': 0.9708953946013117, 'colsample_bytree': 0.5502175297444631} (1.5 min)
+andmal_appid_main_r2_f1_small.npz saved: train=20111 cal=8381 calseen=5028 te=8380 (2.0 min)
+  f2 PSO-XGBoost: inner AUC 0.6166 {'learning_rate': 0.04916016640314939, 'max_depth': 6, 'n_estimators': 283, 'subsample': 0.7777621694209909, 'colsample_bytree': 0.5545322461987549} (1.7 min)
+andmal_appid_main_r2_f2_small.npz saved: train=20112 cal=8380 calseen=5028 te=8380 (2.2 min)
+  f3 PSO-XGBoost: inner AUC 0.6180 {'learning_rate': 0.08059961688570341, 'max_depth': 4, 'n_estimators': 249, 'subsample': 0.7622446774295687, 'colsample_bytree': 0.6514160502260524} (1.8 min)
+andmal_appid_main_r2_f3_small.npz saved: train=20112 cal=8379 calseen=5028 te=8381 (2.3 min)
+  f4 PSO-XGBoost: inner AUC 0.6130 {'learning_rate': 0.038090771586727974, 'max_depth': 4, 'n_estimators': 400, 'subsample': 0.6052381606678509, 'colsample_bytree': 0.7736696984528365} (1.7 min)
+andmal_appid_main_r2_f4_small.npz saved: train=20112 cal=8380 calseen=5029 te=8379 (2.2 min)
+DONE andmal appid main 2 small

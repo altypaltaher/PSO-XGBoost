@@ -2,6 +2,7 @@
 
 Usage: python train_v2.py <dataset> <protocol> <features> <repeat> <modelset>
   dataset  : andmal (CICAndMal2017 app-level, groups = app) | aagm (CIC-AAGM2017, natural prevalence, no app ids)
+  protocol : appid -> as app, but grouped by application identity (13 benign packages captured twice share a group)
   protocol : app  -> outer StratifiedGroupKFold(5) by app; training apps split by app into FIT apps (75%) and CAL apps
                      (25%; 'held-out-app calibration'); 20% of the FIT-app flows are withheld from training as
                      'seen-app calibration'; inner tuning CV grouped by app.
@@ -108,14 +109,17 @@ def search(method, kind, X, y, folds, seed):
 if __name__ == "__main__":
     ds, proto, feats, rep, mset = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), sys.argv[5]
     X, y, g, fam, cols = load(ds, feats); seed0 = 42 + 100 * rep
+    if proto == "appid":   # revision 3: group by application identity (MD5 for malware, package name for benign)
+        sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); from shift_v2 import ident
+        g = np.array([ident(a) for a in g])
     print(ds, proto, feats, rep, mset, X.shape, f"malware {y.mean():.3f}", flush=True)
-    outer = (StratifiedGroupKFold(5, shuffle=True, random_state=seed0).split(X, y, g) if proto == "app"
+    outer = (StratifiedGroupKFold(5, shuffle=True, random_state=seed0).split(X, y, g) if proto in ("app", "appid")
              else StratifiedKFold(5, shuffle=True, random_state=seed0).split(X, y))
     for f, (tr, te) in enumerate(outer):
         fn = OUT / f"{ds}_{proto}_{feats}_r{rep}_f{f}_{mset}.npz"
         if fn.exists(): continue
         t0 = time.time(); seed = seed0 + f; parts = {}
-        if proto == "app":
+        if proto in ("app", "appid"):
             a, b = next(StratifiedGroupKFold(4, shuffle=True, random_state=seed).split(X[tr], y[tr], g[tr]))
             fit_apps, cal_held = tr[a], tr[b]
             trn, cal_seen = train_test_split(fit_apps, test_size=.2, random_state=seed, stratify=y[fit_apps])
